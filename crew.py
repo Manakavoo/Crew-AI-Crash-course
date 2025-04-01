@@ -1,3 +1,4 @@
+#crew.py file
 from crewai import Crew,Process
 from agents import blog_researcher,blog_writer
 from tasks import research_task,write_task
@@ -13,7 +14,7 @@ crew = Crew(
   max_rpm=100,
   share_crew=True
 )
-
+print("Crew AI initialized with enhanced configurations.")
 ## start the task execution process with enhanced feedback
 result=crew.kickoff(inputs={'topic':'AI VS ML VS DL vs Data Science'})
 print(result)

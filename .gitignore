@@ -1,0 +1,17 @@
+db/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+*.log
+*.pkl
+*.zip
+*.md
+practise.py
+*.csv
+*.json
+*.xlsx
+*.xls
+*.docx
+config.bat
+node_modules
